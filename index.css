@@ -1,0 +1,30 @@
+body
+{
+    background-color: greenyellow;  
+    color: black;
+
+}
+
+h1
+{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2
+{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.Help
+{
+     margin-top: 250px;
+}
+
+.Intro
+{
+  text-align: center;
+  margin-top: 60px;
+  font-size: 2.2;
+}

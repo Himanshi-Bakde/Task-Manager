@@ -1,0 +1,20 @@
+body
+{
+    background-color: greenyellow;
+    color: black;
+    text-align: center;
+}
+
+#SignupEmail
+{
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+
+#SignupPass
+{
+   text-align: center;
+    margin-top: 150px;
+    margin-bottom: 150px;  
+}

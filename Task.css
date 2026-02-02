@@ -1,0 +1,41 @@
+body
+{
+    background-color: greenyellow;
+    color: black;
+    text-align: center;
+}
+
+input{
+    padding:8px;
+    width:250px;
+}
+
+button{
+    padding:8px 12px;
+    cursor:pointer;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    background:white;
+    margin:10px auto;
+    padding:10px;
+    width:400px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:6px;
+}
+
+.status{
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.pending{color:red;}
+.progress{color:orange;}
+.done{color:green;}
